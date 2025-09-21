@@ -1,0 +1,491 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+/* Navbar */
+header {
+    background: #1e1e2f;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: #4db5ff;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 50px;
+    min-height: 80vh;
+    background: #eaf1f9;
+}
+
+.hero-text {
+    margin-top: -60px;    
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    color: #1e1e2f;
+    margin-bottom: 5px;
+}
+
+.hero-text h2 {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+.hero-text p {
+    max-width: 500px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #1e40af;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 80px 60px;
+    min-height: 80vh;
+    background: #eaf1f9; 
+}
+
+
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #1e1e2f;
+}
+
+/* About */
+.about {
+    padding: 40px 60px;
+    background: #eaf1f9; 
+}
+
+.about-text {
+    margin-top: -30px;     
+}
+
+.about-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #1e1e2f;
+    margin-bottom: 40px;
+    padding-bottom: 5px;
+}
+
+.about-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-content img {
+    width: 250px;
+    border-radius: 50%;
+    border: 5px solid #1e40af;
+    box-shadow: 0 10px 12px rgba(0,0,0,0.15);
+}
+
+.about-text {
+    flex: 1;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+}
+
+.about-text .hello {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1e40af;
+    margin-right: 6px;
+}
+
+
+.hero-img img {
+    width: 200px;
+    border-radius: 60%;
+    border: 7px solid #3051bd; 
+    box-shadow: 0 20px 12px rgba(0,0,0,0.15);
+}
+
+.about-content img {
+    width: 220px;
+    border-radius: 50%;
+    border: 5px solid #1e40af; 
+    margin-right: 30px;
+}
+
+
+.about-content img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+/* Portfolio */
+.portfolio {
+    background: #f0f6ff;
+    padding: 30px;
+}
+
+.portfolio-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1e1e2f;
+}
+
+.portfolio-subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Layout tiap project */
+.portfolio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.portfolio-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #fff;
+    border: 2px solid #1e40af;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Gambar dibatasi */
+.portfolio-img-wrapper {
+    flex: 1;
+    max-width: 250px; 
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #1e40af;
+    background: #fff;
+}
+
+.portfolio-img-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; 
+}
+
+/* Deskripsi */
+.portfolio-desc {
+    flex: 2;
+}
+
+.portfolio-desc h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1e1e2f;
+}
+
+.portfolio-desc p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .portfolio-row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .portfolio-img-wrapper {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+
+/* CV */
+.cv {
+    padding: 20px 20px;
+    text-align: center;
+}
+
+.cv h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #1e1e2f;
+}
+
+.cv-frame {
+    width: 100%;
+    max-width: 800px;
+    height: 600px;
+    border: none;
+    margin-top: 10;       
+}
+
+
+/* Contact */
+
+.contact {
+    padding: 30px 60px;
+    background: #eaf1f9;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.contact-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px; 
+    color: #1e1e2f;
+    font-weight: 700;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+    max-width: 1200px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+/* Box Info Kontak */
+.contact-info {
+    flex: 0; 
+    min-width: 300px; 
+    background: #1e40af; 
+    color: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    border-top-left-radius: 15px; 
+    border-bottom-left-radius: 15px; 
+}
+
+.contact-info-header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #ffffff; 
+}
+
+.contact-info-header p {
+    font-size: 2.5rem;
+    line-height: 3;
+    color: rgba(255, 255, 255, 0.9); 
+    margin-bottom: 30px;
+}
+
+.contact-details p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 4px; 
+}
+
+.contact-details span {
+    font-size: 1.3rem;
+    margin-right: 10px;
+}
+
+.contact-details a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+/* Box Form Kirim Pesan */
+.contact-form {
+    flex: 1;
+    min-width: 345px; 
+    background: #ffffff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    border-top-right-radius: 15px; 
+    border-bottom-right-radius: 15px; 
+}
+
+.contact-form h3 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #1e1e2f;
+    text-align: center;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd; 
+    border-radius: 10px; 
+    font-family: 'Arial', sans-serif; 
+    font-size: 1rem;
+    box-sizing: border-box; 
+}
+
+.contact-form textarea {
+    resize: none; 
+}
+
+.contact-form button {
+    background: #1e40af; 
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px; 
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background 0.3s ease;
+    width: 100%;
+    font-weight: 600;
+}
+
+.contact-form button:hover {
+    background: #6db8ed; 
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; 
+        padding: 20px;
+    }
+    .contact-info, .contact-form {
+        border-radius: 10px; 
+        flex: none; 
+        width: 100%; 
+    }
+    .contact-info {
+        margin-bottom: 20px; 
+    }
+}
+
+
+/* CRUD Profile Section */
+.profile-section {
+    padding: 40px 60px;
+    background: #f0f6ff;
+    min-height: 80vh;
+}
+
+.profile-section h2 {
+    font-size: 2rem;
+    color: #1e1e2f;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Tombol */
+.btn-primary {
+    background: #1e40af;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: #4db5ff;
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+/* Tabel */
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.profile-table th {
+    background: #1e40af;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+}
+
+.profile-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-table tr:hover {
+    background: #f9f9f9;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #1e1e2f;
+    color: #eaf1f9;
+    margin-top: 0px;
+}
